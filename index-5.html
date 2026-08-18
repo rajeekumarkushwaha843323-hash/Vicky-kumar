@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b14">
+<title>AI Creator News — Vicky Kumar</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
+body{background:#f4f6fb;color:#111827;line-height:1.5}.dark{background:#070b12;color:#f8fafc}
+.container{width:94%;max-width:1400px;margin:auto}
+header{background:#070b14;color:#fff;position:sticky;top:0;z-index:100}
+.header{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.logo{font-size:25px;font-weight:900;white-space:nowrap}.logo span{color:#8b5cf6}.logo small{display:block;font-size:11px;color:#94a3b8}
+.search{display:flex;flex:1;max-width:520px}.search input{width:100%;padding:12px;border:0;outline:0}.search button{border:0;background:#7c3aed;color:#fff;padding:12px 18px;cursor:pointer}
+.headbtn{border:0;background:#182033;color:#fff;padding:11px 13px;border-radius:8px;cursor:pointer}
+nav{background:#fff;border-bottom:1px solid #ddd}.dark nav{background:#111827;border-color:#263244}
+.nav{display:flex;gap:22px;overflow:auto;padding:13px 0}.nav a{color:inherit;text-decoration:none;font-weight:700;white-space:nowrap}
+.breaking{background:#dc2626;color:#fff;padding:9px 0}.breaking b{background:#991b1b;padding:6px 9px;border-radius:5px}
+.hero{margin-top:22px;display:grid;grid-template-columns:2fr 1fr;gap:18px}.hero-main{height:410px;border-radius:18px;overflow:hidden;position:relative;background:linear-gradient(transparent,rgba(0,0,0,.9)),url("https://images.unsplash.com/photo-1504711434969-e33886168f5c") center/cover}.hero-text{position:absolute;bottom:0;padding:30px;color:#fff}.hero-text h1{font-size:36px;line-height:1.2;margin:10px 0}.badge{display:inline-block;background:#7c3aed;color:#fff;padding:5px 9px;border-radius:5px;font-size:11px;font-weight:800}.side{display:flex;flex-direction:column;gap:14px}.side-card,.card,.channel,.upload,.profile,.saved,.contact{background:#fff;border:1px solid #e2e6ed;border-radius:15px}.dark .side-card,.dark .card,.dark .channel,.dark .upload,.dark .profile,.dark .saved,.dark .contact{background:#111827;border-color:#263244}
+.side-card{padding:20px}.side-card h3{margin-top:9px}
+.section{margin-top:35px}.title{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.title h2{font-size:25px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.card{overflow:hidden}.card img{width:100%;height:175px;object-fit:cover}.body{padding:15px}.body h3{margin:9px 0}.muted{color:#6b7280}.dark .muted{color:#9ca3af}
+.actions{display:flex;gap:6px;margin-top:13px}.actions button,.follow,.view,.uploadbtn{flex:1;border:0;border-radius:7px;padding:10px;cursor:pointer}.primary{background:#7c3aed;color:#fff}.secondary{background:#e5e7eb;color:#111}.dark .secondary{background:#273244;color:#fff}
+.country-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.country{background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px;text-align:center;font-weight:700;cursor:pointer}.dark .country{background:#111827;border-color:#263244}.country:hover{background:#7c3aed;color:#fff}
+.filters{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}select,input,textarea{padding:12px;border:1px solid #d6dae2;border-radius:8px;width:100%;outline:0} .dark select,.dark input,.dark textarea{background:#0f172a;color:#fff;border-color:#334155}
+.video-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.video{background:#0f172a;color:#fff;border-radius:14px;overflow:hidden}.video img{width:100%;height:180px;object-fit:cover}.video-body{padding:14px}.video-actions{display:flex;gap:7px;margin-top:10px}.video-actions button{flex:1;padding:9px;border:0;border-radius:7px;cursor:pointer}
+.upload{padding:30px;text-align:center;border:2px dashed #7c3aed}.upload input{max-width:600px;margin:18px auto}.progress{height:20px;background:#e5e7eb;border-radius:20px;overflow:hidden;margin:14px auto;max-width:700px}.bar{height:100%;width:0;background:linear-gradient(90deg,#7c3aed,#ec4899);color:#fff;text-align:center;font-size:12px}
+.channels{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.channel{padding:20px}.avatar{width:70px;height:70px;border-radius:50%;background:linear-gradient(135deg,#7c3aed,#ec4899);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;margin-bottom:12px}.ai{background:linear-gradient(135deg,#10b981,#06b6d4)}.news{background:linear-gradient(135deg,#ef4444,#f97316)}.stats{display:flex;justify-content:space-between;margin:12px 0;padding:9px 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd;font-size:12px}.view{background:#111827;color:#fff;margin-top:7px;width:100%}
+.profile,.saved,.contact{padding:25px}.profile{display:flex;align-items:center;gap:18px}.profile .avatar{margin:0}.profile button{margin-left:auto}.saved-list{margin-top:15px}.saved-item{padding:12px 0;border-bottom:1px solid #ddd;display:flex;justify-content:space-between;gap:10px}.remove{border:0;background:#ef4444;color:#fff;padding:7px;border-radius:6px;cursor:pointer}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.contact form{display:grid;gap:10px}.social a{display:block;color:#fff;text-decoration:none;padding:13px;border-radius:8px;margin:10px 0}.ig{background:linear-gradient(45deg,#f97316,#ec4899,#8b5cf6)}.fb{background:#1877f2}
+footer{margin-top:50px;background:#050914;color:#fff;padding:40px 0 20px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:25px}.footer-grid a{display:block;color:#9ca3af;text-decoration:none;margin:8px 0}.copyright{text-align:center;border-top:1px solid #273244;margin-top:30px;padding-top:20px;color:#9ca3af}
+.modal{display:none;position:fixed;inset:0;background:#000b;z-index:999;align-items:center;justify-content:center;padding:20px}.modalbox{background:#fff;color:#111;width:100%;max-width:520px;padding:25px;border-radius:15px}.dark .modalbox{background:#111827;color:#fff}.close{float:right;border:0;background:#ef4444;color:#fff;padding:7px;border-radius:5px}
+@media(max-width:1050px){.grid,.video-grid{grid-template-columns:repeat(2,1fr)}.channels{grid-template-columns:repeat(2,1fr)}.country-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.header{flex-wrap:wrap}.search{order:3;flex-basis:100%}.hero{grid-template-columns:1fr}.hero-text h1{font-size:27px}.grid,.video-grid,.channels,.contact-grid{grid-template-columns:1fr}.country-grid{grid-template-columns:repeat(2,1fr)}.filters,.footer-grid{grid-template-columns:1fr}.profile{flex-direction:column;text-align:center}.profile button{margin:0}}
+</style>
+</head>
+<body>
+
+<header><div class="container header">
+<div class="logo">📰 AI <span>Creator</span> News<small>Vicky Kumar • India • World • District News</small></div>
+<div class="search"><input id="search" placeholder="News, state, district खोजें..." oninput="searchNews()"><button>🔍</button></div>
+<div><button class="headbtn" onclick="toggleDark()">🌙</button> <button class="headbtn" onclick="login()">👤</button></div>
+</div></header>
+
+<nav><div class="container nav">
+<a href="#home">Home</a><a href="#countries">Countries</a><a href="#states">States</a><a href="#latest">Latest</a><a href="#videos">Videos</a><a href="#upload">Upload</a><a href="#channels">Channels</a><a href="#profile">Profile</a><a href="#contact">Contact</a>
+</div></nav>
+
+<div class="breaking"><div class="container">🔴 <b>BREAKING</b> <marquee>AI Creator News — देश-दुनिया और सभी राज्यों की Latest News</marquee></div></div>
+
+<main class="container" id="home">
+
+<section class="hero">
+<div class="hero-main"><div class="hero-text"><span class="badge">AI CREATOR NEWS</span><h1>देश-दुनिया की खबरें एक ही जगह</h1><p>Country • State • District • Video • Creator News</p></div></div>
+<div class="side">
+<div class="side-card"><span class="badge">INDIA</span><h3>भारत की बड़ी खबरें</h3><p class="muted">State और District के अनुसार News.</p></div>
+<div class="side-card"><span class="badge">BIHAR</span><h3>बिहार District News</h3><p class="muted">Muzaffarpur, Patna, Gaya, Darbhanga और सभी जिलों के लिए.</p></div>
+<div class="side-card"><span class="badge">AI</span><h3>AI & Technology</h3><p class="muted">Future technology और creator updates.</p></div>
+</div>
+</section>
+
+<section class="section" id="countries"><div class="title"><h2>🌍 Countries</h2></div>
+<div class="country-grid">
+<div class="country">🇮🇳 India</div><div class="country">🇺🇸 USA</div><div class="country">🇬🇧 UK</div><div class="country">🇨🇦 Canada</div><div class="country">🇦🇪 UAE</div><div class="country">🇦🇺 Australia</div><div class="country">🇯🇵 Japan</div><div class="country">🇩🇪 Germany</div><div class="country">🇫🇷 France</div><div class="country">🇳🇵 Nepal</div><div class="country">🇸🇬 Singapore</div><div class="country">🌐 All Countries</div>
+</div></section>
+
+<section class="section" id="states"><div class="title"><h2>🇮🇳 State & District News</h2></div>
+<div class="filters">
+<select id="state" onchange="districts()"><option value="">Select State</option><option>Bihar</option><option>Uttar Pradesh</option><option>Jharkhand</option><option>West Bengal</option><option>Madhya Pradesh</option><option>Rajasthan</option><option>Maharashtra</option><option>Delhi</option><option>Punjab</option><option>Haryana</option><option>Gujarat</option><option>Odisha</option><option>Tamil Nadu</option><option>Karnataka</option><option>Kerala</option><option>Assam</option></select>
+<select id="district"><option>Select District</option></select>
+<select><option>All Categories</option><option>Breaking News</option><option>Education</option><option>Crime</option><option>Business</option><option>Sports</option><option>Technology</option><option>Entertainment</option></select>
+</div></section>
+
+<section class="section" id="latest"><div class="title"><h2>🔥 Latest News</h2></div>
+<div class="grid" id="newsGrid">
+<article class="card"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c"><div class="body"><span class="badge">INDIA</span><h3>देश की बड़ी खबरों और महत्वपूर्ण घटनाओं की जानकारी</h3><p class="muted">AI Creator News Update</p><div class="actions"><button class="primary" onclick="readNews('देश की बड़ी खबरें')">Read</button><button class="secondary" onclick="saveNews('देश की बड़ी खबरें')">💾</button><button class="secondary" onclick="shareNews('देश की बड़ी खबरें')">📤</button></div></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1495020689067-958852a7765e"><div class="body"><span class="badge">WORLD</span><h3>दुनिया की महत्वपूर्ण खबरों का Latest Update</h3><p class="muted">World News</p><div class="actions"><button class="primary" onclick="readNews('World News')">Read</button><button class="secondary" onclick="saveNews('World News')">💾</button><button class="secondary" onclick="shareNews('World News')">📤</button></div></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475"><div class="body"><span class="badge">TECH</span><h3>AI और Technology की नई खबरें</h3><p class="muted">Technology Update</p><div class="actions"><button class="primary" onclick="readNews('AI Technology News')">Read</button><button class="secondary" onclick="saveNews('AI Technology News')">💾</button><button class="secondary" onclick="shareNews('AI Technology News')">📤</button></div></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72"><div class="body"><span class="badge">BUSINESS</span><h3>Business और Startup की महत्वपूर्ण खबरें</h3><p class="muted">Business News</p><div class="actions"><button class="primary" onclick="readNews('Business News')">Read</button><button class="secondary" onclick="saveNews('Business News')">💾</button><button class="secondary" onclick="shareNews('Business News')">📤</button></div></div></article>
+</div></section>
+
+<section class="section" id="videos"><div class="title"><h2>🎥 News Videos</h2></div>
+<div class="video-grid">
+<div class="video"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c"><div class="video-body"><h3>आज की बड़ी खबरें</h3><div class="video-actions"><button onclick="shareNews('आज की बड़ी खबरें')">📤 Share</button><button onclick="saveNews('Video: आज की बड़ी खबरें')">💾 Save</button></div></div></div>
+<div class="video"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475"><div class="video-body"><h3>AI Technology News</h3><div class="video-actions"><button onclick="shareNews('AI Technology News')">📤 Share</button><button onclick="saveNews('Video: AI Technology News')">💾 Save</button></div></div></div>
+<div class="video"><img src="https://images.unsplash.com/photo-1495020689067-958852a7765e"><div class="video-body"><h3>World News</h3><div class="video-actions"><button onclick="shareNews('World News')">📤 Share</button><button onclick="saveNews('Video: World News')">💾 Save</button></div></div></div>
+<div class="video"><img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211"><div class="video-body"><h3>Sports News</h3><div class="video-actions"><button onclick="shareNews('Sports News')">📤 Share</button><button onclick="saveNews('Video: Sports News')">💾 Save</button></div></div></div>
+</div></section>
+
+<section class="section" id="upload"><div class="upload">
+<h2>📤 Upload Your News</h2><p>Photo या Video चुनें • अधिकतम <b>1000 MB प्रति file</b></p>
+<input type="file" id="media" accept="image/*,video/*">
+<div id="fileInfo"></div><div class="progress"><div class="bar" id="bar">0%</div></div>
+<button class="uploadbtn primary" onclick="uploadMedia()">🚀 Upload</button>
+<p id="uploadStatus"></p>
+<p class="muted" style="margin-top:10px;font-size:12px">Demo: वास्तविक public upload के लिए backend/cloud storage आवश्यक है।</p>
+</div></section>
+
+<section class="section" id="channels"><div class="title"><h2>🚀 Featured Channels</h2></div>
+<div class="channels">
+<div class="channel"><div class="avatar">VK</div><span class="badge">✓ CREATOR</span><h2>Vicky Kumar</h2><p class="muted">India • Bihar • District News</p><div class="stats"><span>125K Followers</span><span>850 Videos</span></div><button class="follow primary" onclick="follow(this)">+ Follow</button><button class="view" onclick="openChannel('Vicky Kumar')">📺 View Channel</button></div>
+<div class="channel"><div class="avatar ai">AI</div><span class="badge">🤖 AI CHANNEL</span><h2>AI ChatGPT</h2><p class="muted">AI • Technology • Future</p><div class="stats"><span>250K Followers</span><span>1.2K Videos</span></div><button class="follow primary" onclick="follow(this)">+ Follow</button><button class="view" onclick="openChannel('AI ChatGPT')">📺 View Channel</button></div>
+<div class="channel"><div class="avatar">AC</div><span class="badge">⭐ OFFICIAL</span><h2>AI Creator</h2><p class="muted">AI Video • Trending • Creators</p><div class="stats"><span>180K Followers</span><span>2K Videos</span></div><button class="follow primary" onclick="follow(this)">+ Follow</button><button class="view" onclick="openChannel('AI Creator')">📺 View Channel</button></div>
+<div class="channel"><div class="avatar news">VR</div><span class="badge">📰 NEWS</span><h2>Vicky Ranjan News</h2><p class="muted">India • Bihar • World</p><div class="stats"><span>95K Followers</span><span>700 Videos</span></div><button class="follow primary" onclick="follow(this)">+ Follow</button><button class="view" onclick="openChannel('Vicky Ranjan News')">📺 View Channel</button></div>
+</div></section>
+
+<section class="section" id="profile"><div class="title"><h2>👤 Profile</h2></div><div class="profile"><div class="avatar">VK</div><div><h2 id="profileName">Vicky Kumar</h2><p class="muted">AI Creator News Creator</p></div><button class="primary" onclick="editProfile()">✏️ Edit Profile</button></div></section>
+
+<section class="section"><div class="title"><h2>💾 Saved News & Videos</h2></div><div class="saved"><p class="muted">आपकी saved items यहां रहेंगी।</p><div id="savedList" class="saved-list"></div></div></section>
+
+<section class="section" id="contact"><div class="title"><h2>📞 Contact Us</h2></div><div class="contact"><div class="contact-grid"><form onsubmit="sendContact(event)"><input id="cname" placeholder="आपका नाम" required><input id="cemail" type="email" placeholder="Email" required><textarea id="cmsg" rows="5" placeholder="Message" required></textarea><button class="primary" style="padding:12px;border:0;border-radius:8px;cursor:pointer">📨 Send Message</button></form><div class="social"><h2>🌐 Social Media</h2><a class="ig" href="https://www.instagram.com/indian_ladka_stm_wala/" target="_blank">📸 Instagram — @indian_ladka_stm_wala</a><a class="fb" href="https://www.facebook.com/vickyranjan23" target="_blank">📘 Facebook — Vicky Ranjan</a></div></div></div></section>
+
+</main>
+
+<footer><div class="container footer-grid">
+<div><h2>📰 AI Creator News</h2><p>Vicky Kumar • AI • India • World • District News</p></div>
+<div><h3>News</h3><a href="#countries">Countries</a><a href="#states">States</a><a href="#latest">Latest</a></div>
+<div><h3>Creator</h3><a href="#upload">Upload</a><a href="#channels">Channels</a><a href="#profile">Profile</a></div>
+<div><h3>Social</h3><a href="https://www.instagram.com/indian_ladka_stm_wala/" target="_blank">Instagram</a><a href="https://www.facebook.com/vickyranjan23" target="_blank">Facebook</a></div>
+</div><div class="container copyright"><h2>Vicky Kumar News</h2><p>© 2026 Vicky Kumar / AI Creator News • All Rights Reserved</p></div></footer>
+
+<div class="modal" id="modal"><div class="modalbox"><button class="close" onclick="closeModal()">✕</button><h2 id="mtitle"></h2><p id="mtext" style="margin-top:15px"></p></div></div>
+
+<script>
+const MAX_FILE_SIZE=1000*1024*1024;
+function toggleDark(){document.body.classList.toggle('dark');localStorage.setItem('dark',document.body.classList.contains('dark'))}
+if(localStorage.getItem('dark')==='true')document.body.classList.add('dark');
+
+function searchNews(){let q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.innerText.toLowerCase().includes(q)?'':'none')}
+
+const districtMap={
+Bihar:['Muzaffarpur','Patna','Gaya','Darbhanga','Vaishali','Samastipur','Sitamarhi','East Champaran','West Champaran','Bhagalpur','Purnia','Begusarai'],
+'Uttar Pradesh':['Lucknow','Varanasi','Prayagraj','Kanpur Nagar','Agra','Gorakhpur','Ayodhya','Meerut','Noida','Ghaziabad'],
+Jharkhand:['Ranchi','Dhanbad','Jamshedpur','Bokaro','Deoghar'],
+'West Bengal':['Kolkata','Howrah','Siliguri','Darjeeling'],
+'Madhya Pradesh':['Bhopal','Indore','Gwalior','Jabalpur'],
+Rajasthan:['Jaipur','Jodhpur','Kota','Udaipur'],
+Maharashtra:['Mumbai','Pune','Nagpur','Nashik'],
+Delhi:['New Delhi','North Delhi','South Delhi']
+};
+function districts(){let s=document.getElementById('state').value,d=document.getElementById('district');d.innerHTML='<option>Select District</option>'+(districtMap[s]||[]).map(x=>`<option>${x}</option>`).join('')}
+
+function saveNews(title){let a=JSON.parse(localStorage.getItem('savedNews')||'[]');if(!a.includes(title)){a.push(title);localStorage.setItem('savedNews',JSON.stringify(a));alert('✅ Saved');}else alert('यह पहले से Saved है');loadSaved()}
+function loadSaved(){let a=JSON.parse(localStorage.getItem('savedNews')||'[]'),el=document.getElementById('savedList');el.innerHTML=a.length?a.map((x,i)=>`<div class="saved-item"><span>📰 ${x}</span><button class="remove" onclick="removeSaved(${i})">Remove</button></div>`).join(''):'<p class="muted">अभी कुछ saved नहीं है।</p>'}
+function removeSaved(i){let a=JSON.parse(localStorage.getItem('savedNews')||'[]');a.splice(i,1);localStorage.setItem('savedNews',JSON.stringify(a));loadSaved()}
+function shareNews(text){if(navigator.share)navigator.share({title:'AI Creator News',text,url:location.href});else{navigator.clipboard.writeText(text+' '+location.href);alert('🔗 Link copied')}}
+function readNews(t){openModal(t,'यह demo article है। वास्तविक website में verified article, author, date, images और video यहां दिखाए जा सकते हैं।')}
+function openModal(t,m){document.getElementById('mtitle').innerText=t;document.getElementById('mtext').innerText=m;document.getElementById('modal').style.display='flex'}
+function closeModal(){document.getElementById('modal').style.display='none'}
+function follow(b){b.innerText=b.innerText.includes('Follow')? '✓ Following':' + Follow';b.style.background=b.innerText.includes('Following')?'#16a34a':'#7c3aed'}
+function openChannel(n){openModal('📺 '+n,'Channel page demo — यहां channel videos, followers, likes, uploads और analytics जोड़े जा सकते हैं।')}
+function editProfile(){let n=prompt('अपना नाम डालें:',localStorage.getItem('profileName')||'Vicky Kumar');if(n){localStorage.setItem('profileName',n);document.getElementById('profileName').innerText=n}}
+function login(){let n=prompt('आपका नाम:');if(n)alert('Welcome '+n+'! Real login के लिए backend/database चाहिए।')}
+function sendContact(e){e.preventDefault();alert('✅ आपका message तैयार है। Real email/database भेजने के लिए backend चाहिए।');e.target.reset()}
+
+document.getElementById('media').addEventListener('change',function(){let f=this.files[0];if(!f)return;if(f.size>MAX_FILE_SIZE){alert('❌ Maximum file size 1000 MB है।');this.value='';return}document.getElementById('fileInfo').innerHTML='📁 '+f.name+' — '+(f.size/1048576).toFixed(2)+' MB'});
+
+function uploadMedia(){let f=document.getElementById('media').files[0];if(!f){alert('पहले Photo/Video चुनें');return}if(f.size>MAX_FILE_SIZE){alert('❌ File 1000 MB से बड़ी है');return}let p=0,b=document.getElementById('bar');document.getElementById('uploadStatus').innerText='⏳ Demo upload चल रहा है...';let timer=setInterval(()=>{p++;b.style.width=p+'%';b.innerText=p+'%';if(p>=100){clearInterval(timer);document.getElementById('uploadStatus').innerText='✅ Demo upload complete. Real public upload के लिए server/cloud storage जोड़ना होगा।'}},20)}
+
+loadSaved();
+</script>
+</body>
+</html>
